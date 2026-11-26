@@ -42,13 +42,6 @@ My projects follow the same path every time: clean the data → find the pattern
 | [**Bookstore Customer Targeting**](https://github.com/Mharis-khan/book-case-analysis) | Which customers should get the marketing mailing? | Trained a logistic regression model to predict buyers, ranked customers into deciles and assessed lift with a cumulative gains chart. Recommended the top 4 deciles, roughly 23,000 customers, instead of the full list. | R |
 | [**Convenience Store Dashboard**](https://github.com/Mharis-khan/Convivence-store-dashboard) | How is the store performing across sales, products, stores and customers? | End to end interactive dashboard built from raw sales, product, store and customer tables, designed for a non technical audience to answer their own questions. | Power BI |
 
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mharis-khan&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mharis-khan&layout=compact&hide_border=true&langs_count=6" alt="Top languages">
-</p>
-
 ## 📬 Let's connect
 
 I'm always happy to talk data, swap project ideas, or hear about interesting problems.
